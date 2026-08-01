@@ -7,7 +7,7 @@ time.sleep(5)
 
 driver.get("https://github.com/NamanVinodNayak")
 time.sleep(5)
-print(driver.title)
 
+print(driver.title)
 
 driver.close()
