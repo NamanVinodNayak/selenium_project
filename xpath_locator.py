@@ -32,5 +32,4 @@ print(selected2)
 time.sleep(2)
 assert selected2 == False, "Checkbox 1 is still selected"
 
-
 driver.close()
