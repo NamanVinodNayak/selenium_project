@@ -2,6 +2,7 @@ from selenium import webdriver
 from selenium.webdriver.common.by import By
 import time
 
+#Login
 driver = webdriver.Chrome()
 driver.get("https://the-internet.herokuapp.com/login")
 time.sleep(2)
