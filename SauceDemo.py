@@ -23,3 +23,10 @@ WebDriverWait(driver,10).until(
 
 assert "inventory" in driver.current_url
 print("Login successful")
+
+#Product
+total_products = driver.find_elements(By.CSS_SELECTOR,".inventory_item")
+print("-"*50)
+for product in total_products:
+    print(product.text)
+    print("-"*50)
