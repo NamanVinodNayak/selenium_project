@@ -27,6 +27,13 @@ print("Login successful")
 #Product
 total_products = driver.find_elements(By.CSS_SELECTOR,".inventory_item")
 print("-"*50)
+product_count = len(total_products)
 for product in total_products:
     print(product.text)
     print("-"*50)
+    
+assert product_count == 6, "Product count is not 6"
+
+
+    
+    
