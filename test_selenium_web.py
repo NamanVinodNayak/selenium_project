@@ -5,10 +5,11 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
 
     
-def test_webdriver_setup(driver):
+def test_webdriver_setup(browserInstance):
 
-    driver = driver
-
+    driver = browserInstance
+    driver.get("https://www.saucedemo.com/")
+    driver.implicitly_wait(2)
     #Page Title
     print(f"Page Title: {driver.title}")
 
